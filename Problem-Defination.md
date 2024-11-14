@@ -39,76 +39,76 @@
             <td>Constraint</td>
         </tr>
         <tr>
-            <td>Row 5, Column 1</td>
-            <td>Row 5, Column 2</td>
-            <td>Row 5, Column 3</td>
-            <td>Row 5, Column 4</td>
+            <td>5</td>
+            <td>How many compartment does it have? 2</td>
+            <td>3 Compartments</td>
+            <td>Constraint</td>
         </tr>
         <tr>
-            <td>Row 6, Column 1</td>
-            <td>Row 6, Column 2</td>
-            <td>Row 6, Column 3</td>
-            <td>Row 6, Column 4</td>
+            <td>6 </td>
+            <td>Is it chargeable or battery? </td>
+            <td>Battery</td>
+            <td>Objective</td>
         </tr>
         <tr>
-            <td>Row 7, Column 1</td>
-            <td>Row 7, Column 2</td>
-            <td>Row 7, Column 3</td>
-            <td>Row 7, Column 4</td>
+            <td>7</td>
+            <td>What is the material used?</td>
+            <td>   </td>
+            <td>Constraint</td>
         </tr>
         <tr>
-            <td>Row 8, Column 1</td>
-            <td>Row 8, Column 2</td>
-            <td>Row 8, Column 3</td>
-            <td>Row 8, Column 4</td>
+            <td>8</td>
+            <td>What is the budget?</td>
+            <td>2000 rupees</td>
+            <td>Constraint</td>
         </tr>
         <tr>
-            <td>Row 9, Column 1</td>
-            <td>Row 9, Column 2</td>
-            <td>Row 9, Column 3</td>
-            <td>Row 9, Column 4</td>
+            <td>9</td>
+            <td>Weight of the machine?</td>
+            <td>1kg</td>
+            <td>Constraint</td>
         </tr>
         <tr>
-            <td>Row 10, Column 1</td>
-            <td>Row 10, Column 2</td>
-            <td>Row 10, Column 3</td>
-            <td>Row 10, Column 4</td>
+            <td>10</td>
+            <td>Holding capacity?</td>
+            <td>500 Gram</td>
+            <td>Constraint</td>
         </tr>
         <tr>
-            <td>Row 11, Column 1</td>
-            <td>Row 11, Column 2</td>
-            <td>Row 11, Column 3</td>
-            <td>Row 11, Column 4</td>
+            <td>11</td>
+            <td>Quality of prototype?</td>
+            <td>Best</td>
+            <td>Objective</td>
         </tr>
         <tr>
-            <td>Row 12, Column 1</td>
-            <td>Row 12, Column 2</td>
-            <td>Row 12, Column 3</td>
-            <td>Row 12, Column 4</td>
+            <td>12</td>
+            <td>Is it automatic or semiautomatic?</td>
+            <td>Semiautomatic</td>
+            <td>Objective</td>
         </tr>
         <tr>
-            <td>Row 13, Column 1</td>
-            <td>Row 13, Column 2</td>
-            <td>Row 13, Column 3</td>
-            <td>Row 13, Column 4</td>
+            <td>13</td>
+            <td>Does it sense the medicine box?</td>
+            <td>Yes</td>
+            <td>Function</td>
         </tr>
         <tr>
-            <td>Row 14, Column 1</td>
-            <td>Row 14, Column 2</td>
-            <td>Row 14, Column 3</td>
-            <td>Row 14, Column 4</td>
+            <td>14</td>
+            <td>Is it user friendly?</td>
+            <td>Yes</td>
+            <td>Objective</td>
         </tr>
         <tr>
-            <td>Row 15, Column 1</td>
-            <td>Row 15, Column 2</td>
-            <td>Row 15, Column 3</td>
-            <td>Row 15, Column 4</td>
+            <td>15</td>
+            <td>Does it lift the medicine box?</td>
+            <td>yes</td>
+            <td>Function</td>
         </tr>
         <tr>
-            <td>Row 16, Column 1</td>
-            <td>Row 16, Column 2</td>
-            <td>Row 16, Column 3</td>
-            <td>Row 16, Column 4</td>
+            <td>16</td>
+            <td>Does it have a arm movement?</td>
+            <td>Yes</td>
+            <td>Function</td>
         </tr>
     </table>
 </body>
